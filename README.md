@@ -45,7 +45,7 @@ I am a passionate developer focused on building scalable software and AI-driven 
 ## 📞 Let's Connect
 
 - 📧 Email: sahanatalekar01@gmail.com
-- 💼 LinkedIn: [Your LinkedIn Profile Link]
+- 💼 LinkedIn: [Sahana Talekar](https://www.linkedin.com/in/sahanaa-talekar-5977883a4)
 
 ---
 
